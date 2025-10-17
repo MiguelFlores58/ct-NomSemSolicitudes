@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="8OYvu_wHZUGCkmJ6IjvEyQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="docs.google.com/spreadsheets/d/1_K4vpM0S_f2NIb9Ns0mHLS8gpxy-kZDMVg7yY6VUGHs/edit" CVScreenId="3eddf756-edf3-4121-ba66-64e5f0f20851" CvElementArea="1811, 107, 101, 37" CvTextArea="1829, 119, 67, 12" CvTextArgument="EXPORTAR" CvType="Button" DesignTimeRectangle="1814, 110, 97, 32" ElementType="Button" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aria-role='button' type='' class='docs-material-button-raised-primary docs-material-button waffle-printing-print-button' tabindex='0' tag='DIV' aaname='' matching:aria-role='fuzzy' fuzzylevel:aria-role='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:tabindex='fuzzy' fuzzylevel:tabindex='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='EXPORTAR' /&gt;" Guid="b62b2cc5-9097-4538-b59f-ae84149ff0fd" ScopeSelectorArgument="&lt;html app='chrome.exe' title='RPA Solicitudes destajo - Hojas de cálculo de Google' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="3eddf756-edf3-4121-ba66-64e5f0f20851" CvElementArea="1811, 107, 101, 37" CvTextArea="1829, 119, 67, 12" CvTextArgument="EXPORTAR" CvType="Button" DesignTimeRectangle="1830, 110, 65, 32" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Exportar' class='docs-material-button-content' tag='SPAN' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='EXPORTAR' /&gt;" Guid="9c49b12f-19df-4638-81a0-9726cbf9c22f" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="8f30f7765f4f11ea75439fd099e019d2.png" xmlns="">03i8XVw-08UaxYT29KT7Hfw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome RPA Solicitudes destajo - Hojas de cálculo de Google",
+  "Type": "App",
+  "Id": "1zjnRBvHzUe4QUpp2hYx6g",
+  "Reference": "2QJAFWI_MUubaIXXkmuomQ/1zjnRBvHzUe4QUpp2hYx6g",
+  "Created": "2025-10-17T18:09:34.7480119Z",
+  "Updated": "2025-10-17T18:09:34.7480119Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

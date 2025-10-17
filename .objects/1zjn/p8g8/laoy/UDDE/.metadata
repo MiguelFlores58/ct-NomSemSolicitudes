@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Descargar►",
+  "Type": "Element",
+  "Id": "UDDEFTD5jk2L2eL0jsnMNQ",
+  "Reference": "2QJAFWI_MUubaIXXkmuomQ/UDDEFTD5jk2L2eL0jsnMNQ",
+  "ParentRef": "2QJAFWI_MUubaIXXkmuomQ/laoyr1rpk061QAAXQ-O34A",
+  "Created": "2025-10-17T18:37:35.1859923Z",
+  "Updated": "2025-10-17T18:37:35.1859923Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

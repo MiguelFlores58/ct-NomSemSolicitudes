@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Google Chrome - Impresión",
+  "Type": "App",
+  "Id": "pMeh4_Y680S8OgPGG5sz2w",
+  "Reference": "2QJAFWI_MUubaIXXkmuomQ/pMeh4_Y680S8OgPGG5sz2w",
+  "Created": "2025-10-17T18:33:11.8130832Z",
+  "Updated": "2025-10-17T18:33:11.8130832Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome RPA Solicitudes destajo - Hojas de cál(3)",
+  "Type": "Screen",
+  "Id": "v95Sq27XbkqEytERYnNKJQ",
+  "Reference": "2QJAFWI_MUubaIXXkmuomQ/v95Sq27XbkqEytERYnNKJQ",
+  "ParentRef": "2QJAFWI_MUubaIXXkmuomQ/p8g8eo0iVEuQIhbwyGr_PA",
+  "Created": "2025-10-17T18:35:02.9441769Z",
+  "Updated": "2025-10-17T18:35:02.9441769Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

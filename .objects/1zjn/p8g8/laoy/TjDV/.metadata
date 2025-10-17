@@ -1,0 +1,14 @@
+﻿{
+  "Name": "SOLICITUD",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "TjDVfLXN8EG7wknl4yDuyg",
+  "Reference": "2QJAFWI_MUubaIXXkmuomQ/TjDVfLXN8EG7wknl4yDuyg",
+  "ParentRef": "2QJAFWI_MUubaIXXkmuomQ/laoyr1rpk061QAAXQ-O34A",
+  "Created": "2025-10-17T18:22:25.5207314Z",
+  "Updated": "2025-10-17T18:22:25.5207314Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

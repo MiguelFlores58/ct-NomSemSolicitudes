@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="kTtW9pIpkEeFaN0LU5NiQQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="docs.google.com/spreadsheets/d/1_K4vpM0S_f2NIb9Ns0mHLS8gpxy-kZDMVg7yY6VUGHs/edit" CVScreenId="1d360b3c-3df6-4dbd-bf0c-7505c5b2b509" CvTextArea="152, 1016, 81, 13" CvTextArgument="SOLICITUD" CvType="Text" DesignTimeRectangle="153, 1011, 82, 24" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl tableRow='2' tag='SPAN' /&gt;" Guid="879b41bc-7aea-48b6-b369-61d4501f4e27" ScopeSelectorArgument="&lt;html app='chrome.exe' title='RPA Solicitudes destajo - Hojas de cálculo de Google' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="f63ce92078c59c64a37575ff4a05b0bf.png" xmlns="">0wqKkGa4t10iWbQAnfgs9GA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

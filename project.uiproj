@@ -1,0 +1,6 @@
+{
+  "Name": "CT-NomSemSolicitudes",
+  "ProjectType": "Process",
+  "Description": "Solicitudes para excedentes de destajo para la nómina semanal",
+  "MainFile": "Main.xaml"
+}

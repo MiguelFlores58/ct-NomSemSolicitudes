@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Exportar",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "xY5UpVlMIECS3R_3xQM21Q",
+  "Reference": "2QJAFWI_MUubaIXXkmuomQ/xY5UpVlMIECS3R_3xQM21Q",
+  "ParentRef": "2QJAFWI_MUubaIXXkmuomQ/laoyr1rpk061QAAXQ-O34A",
+  "Created": "2025-10-17T18:38:40.7558969Z",
+  "Updated": "2025-10-17T18:38:40.7558969Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

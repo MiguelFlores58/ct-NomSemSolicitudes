@@ -1,0 +1,41 @@
+﻿{
+  "Metadata": {
+    "Id": "afc2724c-d102-497d-9e5d-b10771ed4a28",
+    "Kind": "FormIo"
+  },
+  "DesignProperties": {
+    "Title": "DatosIniciales",
+    "Theme": "Default",
+    "ShowInTaskbar": true,
+    "ShowMargin": true,
+    "CustomStyle": ""
+  },
+  "Data": {
+    "components": [
+      {
+        "label": "Nombre del Excel",
+        "tooltip": "Ejemplo: Pago de Nomina Obra.xlsx",
+        "tableView": true,
+        "key": "nombreDelExcel",
+        "type": "textfield",
+        "input": true
+      },
+      {
+        "label": "Nombre de la hoja de Excel",
+        "tooltip": "Ejemplo: 01-07sep2025 (3)",
+        "tableView": true,
+        "key": "nombreDeLaHojaDeExcel",
+        "type": "textfield",
+        "input": true
+      },
+      {
+        "type": "button",
+        "label": "Submit",
+        "key": "submit",
+        "disableOnInvalid": true,
+        "input": true,
+        "tableView": false
+      }
+    ]
+  }
+}

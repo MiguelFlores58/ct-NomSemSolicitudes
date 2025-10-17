@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Archivo",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "UXjHN78tbUa6LJ9v-wVobw",
+  "Reference": "2QJAFWI_MUubaIXXkmuomQ/UXjHN78tbUa6LJ9v-wVobw",
+  "ParentRef": "2QJAFWI_MUubaIXXkmuomQ/laoyr1rpk061QAAXQ-O34A",
+  "Created": "2025-10-17T18:36:05.8780029Z",
+  "Updated": "2025-10-17T18:36:05.8780029Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
