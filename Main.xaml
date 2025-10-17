@@ -1,4 +1,4 @@
-<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:uga="clr-namespace:UiPath.GSuite.Activities;assembly=UiPath.GSuite.Activities" xmlns:ugas="clr-namespace:UiPath.GSuite.Activities.Sheets;assembly=UiPath.GSuite.Activities" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:ufa="clr-namespace:UiPath.Forms.Activities;assembly=UiPath.Forms.Activities" xmlns:uga="clr-namespace:UiPath.GSuite.Activities;assembly=UiPath.GSuite.Activities" xmlns:ugas="clr-namespace:UiPath.GSuite.Activities.Sheets;assembly=UiPath.GSuite.Activities" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
   <TextExpression.NamespacesForImplementation>
     <sco:Collection x:TypeArguments="x:String">
       <x:String>System.Activities</x:String>
@@ -65,6 +65,10 @@
       <x:String>UiPath.UIAutomationNext.Contracts</x:String>
       <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
       <x:String>UiPath.DataTableUtilities</x:String>
+      <x:String>UiPath.Studio.Forms.Runtime</x:String>
+      <x:String>UiPath.Forms.Activities</x:String>
+      <x:String>UiPath.Platform.GlobalVariables</x:String>
+      <x:String>UiPath.Forms.Activities.Base</x:String>
     </sco:Collection>
   </TextExpression.NamespacesForImplementation>
   <TextExpression.ReferencesForImplementation>
@@ -140,9 +144,11 @@
       <AssemblyReference>UiPath.CV</AssemblyReference>
       <AssemblyReference>UiPath.CV.Activities</AssemblyReference>
       <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Forms.Runtime</AssemblyReference>
+      <AssemblyReference>UiPath.Forms.Activities</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="1121,6418" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="1121,7669" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <Sequence.Variables>
       <Variable x:TypeArguments="x:String" Name="strGSpreadsheet" />
       <Variable x:TypeArguments="sd:DataTable" Name="dtPagosDestajo" />
@@ -152,7 +158,7 @@
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <Sequence DisplayName="Leer Excel y hacer data table" sap:VirtualizedContainerService.HintSize="522,4701" sap2010:WorkflowViewState.IdRef="Sequence_2">
+    <Sequence DisplayName="Leer Excel y hacer data table" sap:VirtualizedContainerService.HintSize="522,4572" sap2010:WorkflowViewState.IdRef="Sequence_2">
       <Sequence.Variables>
         <Variable x:TypeArguments="scg:Dictionary(x:String, x:String)" Name="dictCuentas" />
         <Variable x:TypeArguments="sd:DataRow[]" Name="arrFilasFiltradas" />
@@ -172,28 +178,18 @@
           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
+      <ufa:ShowFormActivity Height="{x:Null}" InstanceName="{x:Null}" Left="{x:Null}" ShowInTaskbar="{x:Null}" ShowMargin="{x:Null}" Title="{x:Null}" Top="{x:Null}" TopMost="{x:Null}" Width="{x:Null}" WindowState="{x:Null}" DisplayName="Show Form" FormId="afc2724c-d102-497d-9e5d-b10771ed4a28" sap:VirtualizedContainerService.HintSize="488,221" sap2010:WorkflowViewState.IdRef="ShowFormActivity_1" IsAsync="False">
+        <ufa:ShowFormActivity.Arguments>
+          <OutArgument x:TypeArguments="x:String" x:Key="nombreDelExcel">[strArchivo]</OutArgument>
+          <OutArgument x:TypeArguments="x:String" x:Key="nombreDeLaHojaDeExcel">[strHoja]</OutArgument>
+        </ufa:ShowFormActivity.Arguments>
+      </ufa:ShowFormActivity>
       <Assign sap:VirtualizedContainerService.HintSize="488,175" sap2010:WorkflowViewState.IdRef="Assign_1">
         <Assign.To>
           <OutArgument x:TypeArguments="x:String">[strPathArchivo]</OutArgument>
         </Assign.To>
         <Assign.Value>
           <InArgument x:TypeArguments="x:String">["C:\robot\Nomina\"]</InArgument>
-        </Assign.Value>
-      </Assign>
-      <Assign sap:VirtualizedContainerService.HintSize="488,175" sap2010:WorkflowViewState.IdRef="Assign_2">
-        <Assign.To>
-          <OutArgument x:TypeArguments="x:String">[strHoja]</OutArgument>
-        </Assign.To>
-        <Assign.Value>
-          <InArgument x:TypeArguments="x:String">["01-07sep2025 (3)"]</InArgument>
-        </Assign.Value>
-      </Assign>
-      <Assign sap:VirtualizedContainerService.HintSize="488,175" sap2010:WorkflowViewState.IdRef="Assign_3">
-        <Assign.To>
-          <OutArgument x:TypeArguments="x:String">[strArchivo]</OutArgument>
-        </Assign.To>
-        <Assign.Value>
-          <InArgument x:TypeArguments="x:String">["Pago de Nomina Obra 2024.xlsx"]</InArgument>
         </Assign.Value>
       </Assign>
       <ui:ReadRange Range="{x:Null}" WorkbookPathResource="{x:Null}" AddHeaders="True" DataTable="[dtPagoNomina]" DisplayName="Read Range Workbook" sap:VirtualizedContainerService.HintSize="488,120" sap2010:WorkflowViewState.IdRef="ReadRange_1" SheetName="[strHoja]" WorkbookPath="[strPathArchivo &amp; strArchivo]" />
@@ -384,7 +380,7 @@ Select rowPago).ToArray()]</InArgument>
           <OutArgument x:TypeArguments="scg:Dictionary(x:String, x:String)">[dictCuentas]</OutArgument>
         </Assign.To>
         <Assign.Value>
-          <InArgument x:TypeArguments="scg:Dictionary(x:String, x:String)">[dtTopesNomina.AsEnumerable().ToDictionary(Function(row) row("clave_empleado").ToString().Trim(), Function(row) row("CUENTA").ToString().Trim())]</InArgument>
+          <InArgument x:TypeArguments="scg:Dictionary(x:String, x:String)">[dtTopesNomina.AsEnumerable().Where(Function(row) Not IsDBNull(row("CUENTA")) AndAlso Not String.IsNullOrEmpty(row("CUENTA").ToString.Trim)).GroupBy(Function(row) row("clave_empleado").ToString().Trim()).ToDictionary(Function(Group) Group.Key, Function(Group) Group.First()("CUENTA").ToString().Trim())]</InArgument>
         </Assign.Value>
       </Assign>
       <ui:AddDataColumn x:TypeArguments="x:String" AllowDBNull="{x:Null}" AutoIncrement="{x:Null}" Column="{x:Null}" DefaultValue="{x:Null}" MaxLength="{x:Null}" Unique="{x:Null}" ColumnName="CUENTA" DataTable="[dtPagosDestajo]" DisplayName="Add Data Column" sap:VirtualizedContainerService.HintSize="488,221" sap2010:WorkflowViewState.IdRef="AddDataColumn`1_2" />
@@ -413,7 +409,7 @@ Select rowPago).ToArray()]</InArgument>
                         <OutArgument x:TypeArguments="x:Object">[CurrentRow("CUENTA")]</OutArgument>
                       </Assign.To>
                       <Assign.Value>
-                        <InArgument x:TypeArguments="x:String">[dictCuentas(CurrentRow("Column3").ToString().Trim())]</InArgument>
+                        <InArgument x:TypeArguments="x:String">[dictCuentas(CurrentRow("No").ToString().Trim())]</InArgument>
                       </Assign.Value>
                     </Assign>
                   </Sequence>
@@ -484,14 +480,15 @@ Select rowPago).ToArray()]</InArgument>
         </ugas:GoogleSheetsApplicationScope.CredentialSecret>
       </ugas:GoogleSheetsApplicationScope>
     </Sequence>
-    <Delay Duration="00:00:03" sap:VirtualizedContainerService.HintSize="522,123" sap2010:WorkflowViewState.IdRef="Delay_1" />
-    <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[dtPagosDestajo]" DisplayName="For Each Row in Data Table" sap:VirtualizedContainerService.HintSize="522,1462" sap2010:WorkflowViewState.IdRef="ForEachRow_1">
+    <Delay Duration="00:00:02" sap:VirtualizedContainerService.HintSize="522,123" sap2010:WorkflowViewState.IdRef="Delay_1" />
+    <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="522,118" sap2010:WorkflowViewState.IdRef="MessageBox_2" Text="[&quot;Revise la pestaña recién creada con los montos a solicitar y de aceptar para continuar. Debe dejar abierta la Hoja SOLICITUD para que el robot interactúe con ella&quot;]" />
+    <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[dtPagosDestajo]" DisplayName="For Each Row in Data Table" sap:VirtualizedContainerService.HintSize="522,2724" sap2010:WorkflowViewState.IdRef="ForEachRow_1">
       <ui:ForEachRow.Body>
         <ActivityAction x:TypeArguments="sd:DataRow">
           <ActivityAction.Argument>
             <DelegateInArgument x:TypeArguments="sd:DataRow" Name="CurrentRow" />
           </ActivityAction.Argument>
-          <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="518,1280" sap2010:WorkflowViewState.IdRef="Sequence_16">
+          <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="518,2542" sap2010:WorkflowViewState.IdRef="Sequence_16">
             <sap:WorkflowViewStateService.ViewState>
               <scg:Dictionary x:TypeArguments="x:String, x:Object">
                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -533,23 +530,20 @@ Select rowPago).ToArray()]</InArgument>
               </sap:WorkflowViewStateService.ViewState>
             </ugas:GoogleSheetsApplicationScope>
             <Delay Duration="00:00:03" sap:VirtualizedContainerService.HintSize="484,123" sap2010:WorkflowViewState.IdRef="Delay_2" />
-            <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Impresion de la solicitud " HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="484,48" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="e03628ca-571e-4a9e-b396-b88afe3a38e4" Version="V2">
+            <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Impresion de la solicitud " HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="484,1310" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="e03628ca-571e-4a9e-b396-b88afe3a38e4" Version="V2">
               <uix:NApplicationCard.Body>
                 <ActivityAction x:TypeArguments="x:Object">
                   <ActivityAction.Argument>
                     <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
                   </ActivityAction.Argument>
-                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,1190" sap2010:WorkflowViewState.IdRef="Sequence_10">
+                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,1029" sap2010:WorkflowViewState.IdRef="Sequence_10">
                     <sap:WorkflowViewStateService.ViewState>
                       <scg:Dictionary x:TypeArguments="x:String, x:Object">
                         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                       </scg:Dictionary>
                     </sap:WorkflowViewStateService.ViewState>
-                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'SOLICITUD'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,227" sap2010:WorkflowViewState.IdRef="NClick_1" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="e03628ca-571e-4a9e-b396-b88afe3a38e4" Version="V5">
-                      <uix:NClick.Target>
-                        <uix:TargetAnchorable BrowserURL="docs.google.com/spreadsheets/d/1_K4vpM0S_f2NIb9Ns0mHLS8gpxy-kZDMVg7yY6VUGHs/edit" CVScreenId="1d360b3c-3df6-4dbd-bf0c-7505c5b2b509" ContentHash="kTtW9pIpkEeFaN0LU5NiQQ" CvTextArea="152, 1016, 81, 13" CvTextArgument="SOLICITUD" CvType="Text" DesignTimeRectangle="153, 1011, 82, 24" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl tableRow='2' tag='SPAN' /&gt;" Guid="879b41bc-7aea-48b6-b369-61d4501f4e27" InformativeScreenshot="f63ce92078c59c64a37575ff4a05b0bf.png" Reference="2QJAFWI_MUubaIXXkmuomQ/TjDVfLXN8EG7wknl4yDuyg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='RPA Solicitudes destajo - Hojas de cálculo de Google' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive" />
-                      </uix:NClick.Target>
-                      <uix:NClick.VerifyOptions>
+                    <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,249" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_1" InteractionMode="HardwareEvents" Shortcuts="[d(hk)][d(alt)]f[u(alt)][u(hk)]" Version="V5">
+                      <uix:NKeyboardShortcuts.VerifyOptions>
                         <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
                           <uix:VerifyExecutionOptions.Retry>
                             <InArgument x:TypeArguments="x:Boolean" />
@@ -558,13 +552,10 @@ Select rowPago).ToArray()]</InArgument>
                             <InArgument x:TypeArguments="x:Double" />
                           </uix:VerifyExecutionOptions.Timeout>
                         </uix:VerifyExecutionOptions>
-                      </uix:NClick.VerifyOptions>
-                    </uix:NClick>
-                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Archivo'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,227" sap2010:WorkflowViewState.IdRef="NClick_5" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="e03628ca-571e-4a9e-b396-b88afe3a38e4" Version="V5">
-                      <uix:NClick.Target>
-                        <uix:TargetAnchorable BrowserURL="docs.google.com/spreadsheets/d/1_K4vpM0S_f2NIb9Ns0mHLS8gpxy-kZDMVg7yY6VUGHs/edit" CVScreenId="e704fde5-a885-49fd-a471-14b65905d8cf" ContentHash="LPdg-Y3jpEWER9lGFml5lA" CvTextArea="68, 133, 51, 14" CvTextArgument="Archivo" CvType="Text" DesignTimeRectangle="62, 129, 65, 24" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-role='menuitem' tag='DIV' /&gt;" Guid="0d815c87-35d0-463c-b375-84b278facf63" InformativeScreenshot="5a6c56176a08619d1a87e67420d6cfc9.png" Reference="2QJAFWI_MUubaIXXkmuomQ/UXjHN78tbUa6LJ9v-wVobw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='RPA Solicitudes destajo - Hojas de cálculo de Google' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive" />
-                      </uix:NClick.Target>
-                      <uix:NClick.VerifyOptions>
+                      </uix:NKeyboardShortcuts.VerifyOptions>
+                    </uix:NKeyboardShortcuts>
+                    <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,249" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_2" InteractionMode="HardwareEvents" Shortcuts="[d(hk)]d[u(hk)]" Version="V5">
+                      <uix:NKeyboardShortcuts.VerifyOptions>
                         <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
                           <uix:VerifyExecutionOptions.Retry>
                             <InArgument x:TypeArguments="x:Boolean" />
@@ -573,13 +564,10 @@ Select rowPago).ToArray()]</InArgument>
                             <InArgument x:TypeArguments="x:Double" />
                           </uix:VerifyExecutionOptions.Timeout>
                         </uix:VerifyExecutionOptions>
-                      </uix:NClick.VerifyOptions>
-                    </uix:NClick>
-                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Descargar►'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,227" sap2010:WorkflowViewState.IdRef="NClick_7" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="e03628ca-571e-4a9e-b396-b88afe3a38e4" Version="V5">
-                      <uix:NClick.Target>
-                        <uix:TargetAnchorable BrowserURL="docs.google.com/spreadsheets/d/1_K4vpM0S_f2NIb9Ns0mHLS8gpxy-kZDMVg7yY6VUGHs/edit" CVScreenId="e8d432d8-e5f4-476b-9c3d-bcf914670f75" ContentHash="IjZOK1MnBE24XAd11DENZw" CvTextArea="100, 377, 67, 16" CvTextArgument="Descargar" CvType="Text" DesignTimeRectangle="63, 369, 320, 32" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-role='menuitem' css-selector='body&amp;gt;div&amp;gt;div' idx='91' tag='DIV' /&gt;" Guid="3cce5a2b-f128-4e7f-a2de-efca8087112a" InformativeScreenshot="1854bcd2f822b07cdc33d93c049dad5f.png" Reference="2QJAFWI_MUubaIXXkmuomQ/UDDEFTD5jk2L2eL0jsnMNQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='RPA Solicitudes destajo - Hojas de cálculo de Google' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive" />
-                      </uix:NClick.Target>
-                      <uix:NClick.VerifyOptions>
+                      </uix:NKeyboardShortcuts.VerifyOptions>
+                    </uix:NKeyboardShortcuts>
+                    <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,249" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_3" InteractionMode="HardwareEvents" Shortcuts="[d(hk)]p[u(hk)]" Version="V5">
+                      <uix:NKeyboardShortcuts.VerifyOptions>
                         <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
                           <uix:VerifyExecutionOptions.Retry>
                             <InArgument x:TypeArguments="x:Boolean" />
@@ -588,28 +576,13 @@ Select rowPago).ToArray()]</InArgument>
                             <InArgument x:TypeArguments="x:Double" />
                           </uix:VerifyExecutionOptions.Timeout>
                         </uix:VerifyExecutionOptions>
-                      </uix:NClick.VerifyOptions>
-                    </uix:NClick>
-                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'PDF (.pdf)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,227" sap2010:WorkflowViewState.IdRef="NClick_8" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="e03628ca-571e-4a9e-b396-b88afe3a38e4" Version="V5">
-                      <uix:NClick.Target>
-                        <uix:TargetAnchorable BrowserURL="docs.google.com/spreadsheets/d/1_K4vpM0S_f2NIb9Ns0mHLS8gpxy-kZDMVg7yY6VUGHs/edit" CVScreenId="af2b53b1-8847-4b5b-aedd-c54868872361" ContentHash="g8yeUEc0gUKuVas75ZULQg" CvTextArea="399, 447, 66, 17" CvTextArgument="PDF (.pdf)" CvType="Text" DesignTimeRectangle="400, 446, 273, 20" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='goog-menuitem-content' css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div' idx='123' tag='DIV' /&gt;" Guid="99a70221-79f1-4fee-bad7-82084bbb3c5b" InformativeScreenshot="e3c42628bb445dd0e8d6f70da1d5c206.png" Reference="2QJAFWI_MUubaIXXkmuomQ/Z4PL5wOPq0C_XaNYZsohTA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='RPA Solicitudes destajo - Hojas de cálculo de Google' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive" />
-                      </uix:NClick.Target>
-                      <uix:NClick.VerifyOptions>
-                        <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
-                          <uix:VerifyExecutionOptions.Retry>
-                            <InArgument x:TypeArguments="x:Boolean" />
-                          </uix:VerifyExecutionOptions.Retry>
-                          <uix:VerifyExecutionOptions.Timeout>
-                            <InArgument x:TypeArguments="x:Double" />
-                          </uix:VerifyExecutionOptions.Timeout>
-                        </uix:VerifyExecutionOptions>
-                      </uix:NClick.VerifyOptions>
-                    </uix:NClick>
-                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Exportar'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,220" sap2010:WorkflowViewState.IdRef="NClick_9" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="e03628ca-571e-4a9e-b396-b88afe3a38e4" Version="V5">
+                      </uix:NKeyboardShortcuts.VerifyOptions>
+                    </uix:NKeyboardShortcuts>
+                    <uix:NClick ActivateBefore="True" ClickType="Single" DelayBefore="2" DisplayName="Click 'Exportar'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,220" sap2010:WorkflowViewState.IdRef="NClick_9" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="e03628ca-571e-4a9e-b396-b88afe3a38e4" Version="V5">
                       <uix:NClick.Target>
                         <uix:TargetAnchorable BrowserURL="docs.google.com/spreadsheets/d/1_K4vpM0S_f2NIb9Ns0mHLS8gpxy-kZDMVg7yY6VUGHs/edit" CVScreenId="3eddf756-edf3-4121-ba66-64e5f0f20851" ContentHash="8OYvu_wHZUGCkmJ6IjvEyQ" CvElementArea="1811, 107, 101, 37" CvTextArea="1829, 119, 67, 12" CvTextArgument="EXPORTAR" CvType="Button" DesignTimeRectangle="1814, 110, 97, 32" ElementType="Button" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aria-role='button' type='' class='docs-material-button-raised-primary docs-material-button waffle-printing-print-button' tabindex='0' tag='DIV' aaname='' matching:aria-role='fuzzy' fuzzylevel:aria-role='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:tabindex='fuzzy' fuzzylevel:tabindex='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='EXPORTAR' /&gt;" Guid="b62b2cc5-9097-4538-b59f-ae84149ff0fd" InformativeScreenshot="8f30f7765f4f11ea75439fd099e019d2.png" Reference="2QJAFWI_MUubaIXXkmuomQ/xY5UpVlMIECS3R_3xQM21Q" ScopeSelectorArgument="&lt;html app='chrome.exe' title='RPA Solicitudes destajo - Hojas de cálculo de Google' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
                           <uix:TargetAnchorable.Anchors>
-                            <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                            <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
                               <uix:Target CVScreenId="3eddf756-edf3-4121-ba66-64e5f0f20851" CvElementArea="1811, 107, 101, 37" CvTextArea="1829, 119, 67, 12" CvTextArgument="EXPORTAR" CvType="Button" DesignTimeRectangle="1830, 110, 65, 32" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Exportar' class='docs-material-button-content' tag='SPAN' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='EXPORTAR' /&gt;" Guid="9c49b12f-19df-4638-81a0-9726cbf9c22f" SearchSteps="FuzzySelector, CV" />
                             </scg:List>
                           </uix:TargetAnchorable.Anchors>
@@ -634,7 +607,7 @@ Select rowPago).ToArray()]</InArgument>
               </uix:NApplicationCard.TargetApp>
               <sap:WorkflowViewStateService.ViewState>
                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                   <x:Boolean x:Key="IsPinned">False</x:Boolean>
                 </scg:Dictionary>
               </sap:WorkflowViewStateService.ViewState>
@@ -643,6 +616,6 @@ Select rowPago).ToArray()]</InArgument>
         </ActivityAction>
       </ui:ForEachRow.Body>
     </ui:ForEachRow>
-    <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="522,109" sap2010:WorkflowViewState.IdRef="MessageBox_1" Text="[&quot;Proceso terminado&quot;]" />
+    <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="522,109" sap2010:WorkflowViewState.IdRef="MessageBox_1" Text="[&quot;Proceso terminado, revise su carpeta de descargas para ver los pdf creados&quot;]" />
   </Sequence>
 </Activity>
